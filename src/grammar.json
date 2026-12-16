@@ -187,6 +187,13 @@
         "type": "SEQ",
         "members": [
           {
+            "type": "REPEAT",
+            "content": {
+              "type": "SYMBOL",
+              "name": "doc_comment"
+            }
+          },
+          {
             "type": "CHOICE",
             "members": [
               {

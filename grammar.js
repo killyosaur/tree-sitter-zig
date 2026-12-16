@@ -269,7 +269,7 @@ export default grammar({
     ),
 
     struct_declaration: $ => seq(
-      optional(choice('extern', 'bitpack')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'struct',
       optional(seq('(', $._full_expression, ')')),
       '{',
@@ -278,7 +278,7 @@ export default grammar({
     ),
 
     opaque_declaration: $ => seq(
-      optional(choice('extern', 'bitpack')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'opaque',
       '{',
       optional($._container_members),
@@ -286,7 +286,7 @@ export default grammar({
     ),
 
     enum_declaration: $ => seq(
-      optional(choice('extern', 'bitpack')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'enum',
       optional(seq('(', $._full_expression, ')')),
       '{',
@@ -295,7 +295,7 @@ export default grammar({
     ),
 
     union_declaration: $ => seq(
-      optional(choice('extern', 'bitpack')),
+      optional(choice('extern', 'packed', 'bitpack')),
       'union',
       optional(seq(
         '(',

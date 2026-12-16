@@ -1364,11 +1364,15 @@
             "named": true
           },
           {
-            "type": "primary_type_expression",
+            "type": "parenthesized_expression",
             "named": true
           },
           {
-            "type": "true",
+            "type": "type_expression",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
             "named": true
           }
         ]
